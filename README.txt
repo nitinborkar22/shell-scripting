@@ -22,8 +22,4 @@ Usage:
 4. Run:
    sudo /usr/local/bin/system_admin_tool.sh
 
-Educational Value:
-------------------
-- Demonstrates every major shell scripting topic.
-- Teaches how to automate Linux administration tasks.
-- Includes best practices like modular functions, logging, error handling.
+
